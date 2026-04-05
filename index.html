@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>StreetPaws – Help a Stray Today</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,300;0,600;0,700;1,300;1,600&family=Nunito:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <a class="nav-logo" href="#home">🐾 Street<span>Paws</span></a>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#post">Post Request</a></li>
+      <li><a href="#ngo">NGO Directory</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="#post" class="nav-cta">+ Post Alert</a>
+  </nav>
+
+
+  <!-- ══════════════════════════
+       HERO
+  ══════════════════════════ -->
+  <section id="home">
+    <div class="hero-left">
+      <div class="hero-tag">🐶 For Strays. For Feeders. For Rescuers.</div>
+      <h1>Every <em>stray</em> deserves a helping hand.</h1>
+      <p>StreetPaws connects local feeders, rescuers, and NGOs so no animal goes without food, care, or medical help. Post a request. Get help fast.</p>
+      <div class="hero-btns">
+        <a href="#post" class="btn-primary">🚨 Post a Request</a>
+        <a href="#ngo" class="btn-secondary">Find an NGO →</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item"><h3>340+</h3><p>Rescues Helped</p></div>
+        <div class="stat-item"><h3>58</h3><p>NGOs Listed</p></div>
+        <div class="stat-item"><h3>12</h3><p>Cities Active</p></div>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <div class="alert-card card-1">
+        <span class="alert-type type-urgent">🚨 Urgent</span>
+        <h4>Injured dog near MG Road</h4>
+        <p>Dog with broken leg, needs immediate vet care. Cannot move.</p>
+        <div class="card-meta">📍 Kolkata · 10 mins ago</div>
+      </div>
+      <div class="alert-card card-2">
+        <span class="alert-type type-food">🍚 Food Needed</span>
+        <h4>Colony cats unfed for 2 days</h4>
+        <p>Regular feeder is out of town. 12 cats need dry food urgently.</p>
+        <div class="card-meta">📍 Salt Lake · 1 hr ago</div>
+      </div>
+      <div class="alert-card card-3">
+        <span class="alert-type type-rescue">🏠 Rescue</span>
+        <h4>Stray pups need foster home</h4>
+        <p>3 week old pups found abandoned. Mother missing. Need foster.</p>
+        <div class="card-meta">📍 Park Street · 3 hrs ago</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <div class="how-strip">
+    <div class="how-step">
+      <div class="how-num">1</div>
+      <h4>Spot a Need</h4>
+      <p>See a stray that needs food, medical help, or rescue? You're in the right place.</p>
+    </div>
+    <div class="how-step">
+      <div class="how-num">2</div>
+      <h4>Post an Alert</h4>
+      <p>Fill in the details — location, urgency, what's needed. Takes 60 seconds.</p>
+    </div>
+    <div class="how-step">
+      <div class="how-num">3</div>
+      <h4>NGOs Respond</h4>
+      <p>Local NGOs and volunteers see your alert and reach out to help.</p>
+    </div>
+    <div class="how-step">
+      <div class="how-num">4</div>
+      <h4>Animal Gets Help</h4>
+      <p>The stray gets the care it deserves. You made it happen. 🐾</p>
+    </div>
+  </div>
+
+
+  <!-- ══════════════════════════
+       LIVE FEED
+  ══════════════════════════ -->
+  <div class="feed-section">
+    <p class="section-label">Live Alerts</p>
+    <h2 class="section-title" style="text-align:center; font-family:'Fraunces',serif; font-size:2.4rem; color:var(--dark-brown); margin-bottom:.4rem;">Recent Requests Near You</h2>
+    <p style="text-align:center; color:var(--brown); margin-bottom:0;">Real posts from feeders and rescuers in your city</p>
+
+    <div class="feed-grid">
+
+      <div class="feed-card fade-in">
+        <div class="feed-card-top">
+          <span class="alert-type type-urgent">🚨 Medical</span>
+          <span style="font-size:.78rem;color:var(--tan);font-weight:600;">5 min ago</span>
+        </div>
+        <h4>Cat with eye infection — Behala</h4>
+        <p>Street cat has severe eye infection, one eye swollen shut. Needs vet visit ASAP.</p>
+        <div class="feed-card-footer">
+          <span>📍 Behala, Kolkata</span>
+          <button class="btn-help">I Can Help</button>
+        </div>
+      </div>
+
+      <div class="feed-card fade-in">
+        <div class="feed-card-top">
+          <span class="alert-type type-food">🍚 Food</span>
+          <span style="font-size:.78rem;color:var(--tan);font-weight:600;">22 min ago</span>
+        </div>
+        <h4>Dog colony unfed — Dum Dum</h4>
+        <p>Around 8 dogs near Dum Dum metro haven't been fed since yesterday morning.</p>
+        <div class="feed-card-footer">
+          <span>📍 Dum Dum, Kolkata</span>
+          <button class="btn-help green">Feed Them</button>
+        </div>
+      </div>
+
+      <div class="feed-card fade-in">
+        <div class="feed-card-top">
+          <span class="alert-type type-rescue">🏠 Foster</span>
+          <span style="font-size:.78rem;color:var(--tan);font-weight:600;">1 hr ago</span>
+        </div>
+        <h4>Newborn kittens need foster</h4>
+        <p>5 newborn kittens found in a drain after rain. Mother not found. Need foster immediately.</p>
+        <div class="feed-card-footer">
+          <span>📍 Tollygunge, Kolkata</span>
+          <button class="btn-help">I Can Foster</button>
+        </div>
+      </div>
+
+      <div class="feed-card fade-in">
+        <div class="feed-card-top">
+          <span class="alert-type type-urgent">🚨 Urgent</span>
+          <span style="font-size:.78rem;color:var(--tan);font-weight:600;">2 hrs ago</span>
+        </div>
+        <h4>Hit-by-vehicle dog — EM Bypass</h4>
+        <p>Dog was hit by a vehicle on EM Bypass, lying near divider. Conscious but can't walk.</p>
+        <div class="feed-card-footer">
+          <span>📍 EM Bypass, Kolkata</span>
+          <button class="btn-help">I Can Help</button>
+        </div>
+      </div>
+
+      <div class="feed-card fade-in">
+        <div class="feed-card-top">
+          <span class="alert-type type-food">🍚 Food</span>
+          <span style="font-size:.78rem;color:var(--tan);font-weight:600;">3 hrs ago</span>
+        </div>
+        <h4>Puppies need food — New Town</h4>
+        <p>4 puppies about 6 weeks old near Action Area II. Very hungry and thin.</p>
+        <div class="feed-card-footer">
+          <span>📍 New Town, Kolkata</span>
+          <button class="btn-help green">Feed Them</button>
+        </div>
+      </div>
+
+      <div class="feed-card fade-in">
+        <div class="feed-card-top">
+          <span class="alert-type type-rescue">🏠 Rescue</span>
+          <span style="font-size:.78rem;color:var(--tan);font-weight:600;">5 hrs ago</span>
+        </div>
+        <h4>Aggressive trapping in Gariahat</h4>
+        <p>Municipal van trapping dogs near Gariahat market. Need NGO intervention urgently.</p>
+        <div class="feed-card-footer">
+          <span>📍 Gariahat, Kolkata</span>
+          <button class="btn-help">Intervene</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+
+  <!-- ══════════════════════════
+       POST A REQUEST
+  ══════════════════════════ -->
+  <section id="post">
+    <p class="section-label">Post a Request</p>
+    <h2 class="section-title">Seen an animal that needs help?</h2>
+    <p class="section-sub">Fill in the details below and local NGOs and volunteers will see your alert right away.</p>
+
+    <div class="post-form fade-in">
+      <div class="req-types">
+        <button class="req-type active" onclick="setActive(this)">
+          <span class="icon">🍚</span> Food Needed
+        </button>
+        <button class="req-type" onclick="setActive(this)">
+          <span class="icon">🏥</span> Medical Help
+        </button>
+        <button class="req-type" onclick="setActive(this)">
+          <span class="icon">🏠</span> Foster/Rescue
+        </button>
+        <button class="req-type" onclick="setActive(this)">
+          <span class="icon">⚠️</span> Other
+        </button>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label>Your Name</label>
+          <input type="text" placeholder="e.g. Adrija"/>
+        </div>
+        <div class="form-group">
+          <label>Phone / WhatsApp</label>
+          <input type="tel" placeholder="+91 98765 43210"/>
+        </div>
+      </div>
+
+      <div class="form-group" style="margin-bottom:1.2rem;">
+        <label>Location / Area</label>
+        <input type="text" placeholder="e.g. Near Gariahat Market, Kolkata"/>
+      </div>
+
+      <div class="form-group" style="margin-bottom:1.2rem;">
+        <label>Describe the Situation</label>
+        <textarea rows="4" placeholder="Tell us what you see — the animal, the condition, what's needed..."></textarea>
+      </div>
+
+      <div class="form-group" style="margin-bottom:1rem;">
+        <label>Urgency Level</label>
+        <div class="urgency-row">
+          <button class="urgency-btn low" onclick="setUrgency(this)">🟢 Low</button>
+          <button class="urgency-btn med active" onclick="setUrgency(this)">🟡 Medium</button>
+          <button class="urgency-btn high" onclick="setUrgency(this)">🔴 High</button>
+        </div>
+      </div>
+
+      <button class="btn-submit">🐾 Post Alert Now</button>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════
+       NGO DIRECTORY
+  ══════════════════════════ -->
+  <section id="ngo">
+    <p class="section-label" style="text-align:center;">NGO Directory</p>
+    <h2 class="section-title">Find Help Near You</h2>
+    <p class="section-sub" style="margin:0 auto 0;">Verified NGOs and rescue groups actively working for strays.</p>
+
+    <div class="ngo-grid">
+
+      <div class="ngo-card fade-in">
+        <div class="ngo-avatar" style="background:#fef3e2;">🐕</div>
+        <h3>Paws & Claws Rescue</h3>
+        <div class="ngo-location">📍 Kolkata, West Bengal</div>
+        <p>Rescuing injured and abandoned dogs and cats across Kolkata since 2015. Run by volunteers.</p>
+        <div class="ngo-tags">
+          <span class="ngo-tag">Medical Aid</span>
+          <span class="ngo-tag">Rescue</span>
+          <span class="ngo-tag">Adoption</span>
+        </div>
+        <button class="btn-contact-ngo">Contact NGO →</button>
+      </div>
+
+      <div class="ngo-card fade-in">
+        <div class="ngo-avatar" style="background:#eaf4e8;">🐈</div>
+        <h3>Stray Cat Network</h3>
+        <div class="ngo-location">📍 Salt Lake, Kolkata</div>
+        <p>Dedicated to TNR (Trap-Neuter-Return) programs and feeding support for stray cats in Kolkata.</p>
+        <div class="ngo-tags">
+          <span class="ngo-tag">TNR Program</span>
+          <span class="ngo-tag">Feeding</span>
+          <span class="ngo-tag">Foster</span>
+        </div>
+        <button class="btn-contact-ngo">Contact NGO →</button>
+      </div>
+
+      <div class="ngo-card fade-in">
+        <div class="ngo-avatar" style="background:#fde8e8;">🚑</div>
+        <h3>Animal Aid Unlimited</h3>
+        <div class="ngo-location">📍 Howrah & surroundings</div>
+        <p>Emergency rescue and veterinary care for injured street animals. 24/7 helpline available.</p>
+        <div class="ngo-tags">
+          <span class="ngo-tag">Emergency</span>
+          <span class="ngo-tag">Vet Care</span>
+          <span class="ngo-tag">24/7</span>
+        </div>
+        <button class="btn-contact-ngo">Contact NGO →</button>
+      </div>
+
+      <div class="ngo-card fade-in">
+        <div class="ngo-avatar" style="background:#f0e6d8;">🌿</div>
+        <h3>Feeder's Circle Kolkata</h3>
+        <div class="ngo-location">📍 South Kolkata</div>
+        <p>A community of daily feeders coordinating food supply for dog and cat colonies across south Kolkata.</p>
+        <div class="ngo-tags">
+          <span class="ngo-tag">Daily Feeding</span>
+          <span class="ngo-tag">Community</span>
+        </div>
+        <button class="btn-contact-ngo">Contact NGO →</button>
+      </div>
+
+      <div class="ngo-card fade-in">
+        <div class="ngo-avatar" style="background:#eaf4e8;">🏠</div>
+        <h3>Forever Home Foster Network</h3>
+        <div class="ngo-location">📍 New Town, Kolkata</div>
+        <p>Connecting rescued animals with temporary foster homes until permanent adoption is found.</p>
+        <div class="ngo-tags">
+          <span class="ngo-tag">Foster</span>
+          <span class="ngo-tag">Adoption</span>
+          <span class="ngo-tag">Puppies</span>
+        </div>
+        <button class="btn-contact-ngo">Contact NGO →</button>
+      </div>
+
+      <div class="ngo-card fade-in">
+        <div class="ngo-avatar" style="background:#fef3e2;">💉</div>
+        <h3>Mobile Vet Squad</h3>
+        <div class="ngo-location">📍 Greater Kolkata</div>
+        <p>Mobile veterinary unit that visits locations to treat injured strays who can't be transported.</p>
+        <div class="ngo-tags">
+          <span class="ngo-tag">Mobile Vet</span>
+          <span class="ngo-tag">Vaccinations</span>
+          <span class="ngo-tag">Treatment</span>
+        </div>
+        <button class="btn-contact-ngo">Contact NGO →</button>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════
+       CONTACT
+  ══════════════════════════ -->
+  <section id="contact">
+    <p class="section-label">Get In Touch</p>
+    <h2 class="section-title">Want to list your NGO or partner with us?</h2>
+    <p class="section-sub">Reach out and we'll get back to you within 24 hours.</p>
+
+    <div class="contact-grid">
+      <div class="contact-info">
+        <h3>Let's work together for strays 🐾</h3>
+        <p>Whether you're an NGO wanting to be listed, a feeder looking for support, or someone who wants to volunteer — we'd love to hear from you.</p>
+        <div class="contact-detail"><span>📧</span> <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="543c3138383b14272026313120243523277a3d3a">[email&#160;protected]</a></div>
+        <div class="contact-detail"><span>📞</span> +91 98300 00000</div>
+        <div class="contact-detail"><span>📍</span> Kolkata, West Bengal</div>
+        <div class="contact-detail"><span>🕐</span> Mon–Sat, 9am – 7pm</div>
+      </div>
+      <div class="contact-form-box">
+        <input type="text" placeholder="Your name"/>
+        <input type="email" placeholder="Email address"/>
+        <input type="text" placeholder="Organisation (if any)"/>
+        <textarea rows="4" placeholder="Tell us how you'd like to help or partner..."></textarea>
+        <button class="btn-submit">Send Message 🐾</button>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    Made with ❤️ for every stray on the street · <strong>StreetPaws</strong> © 2026
+  </footer>
+
+  <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+    // Request type tabs
+    function setActive(el) {
+      document.querySelectorAll('.req-type').forEach(b => b.classList.remove('active'));
+      el.classList.add('active');
+    }
+    // Urgency buttons
+    function setUrgency(el) {
+      document.querySelectorAll('.urgency-btn').forEach(b => b.classList.remove('active'));
+      el.classList.add('active');
+    }
+
+    // Scroll fade-in
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry, i) => {
+        if (entry.isIntersecting) {
+    
